@@ -1,0 +1,68 @@
+{
+  "checks_passed": [
+    "源 JSON SHA-256",
+    "与输入源 JSON 字节相同",
+    "消息数量一致",
+    "公式数量一致",
+    "公式 SVG 数量一致",
+    "表格数量一致",
+    "图形存在: rain",
+    "图形字节哈希: rain",
+    "SVG 几何与内部引用结构: rain",
+    "图形原文件字节: rain",
+    "图形存在: skill-graph",
+    "图形字节哈希: skill-graph",
+    "SVG 几何与内部引用结构: skill-graph",
+    "图形原文件字节: skill-graph",
+    "图形存在: normal",
+    "图形字节哈希: normal",
+    "SVG 几何与内部引用结构: normal",
+    "图形原文件字节: normal",
+    "图形存在: degraded",
+    "图形字节哈希: degraded",
+    "SVG 几何与内部引用结构: degraded",
+    "图形原文件字节: degraded",
+    "DOM ID 唯一",
+    "所有目录锚点存在",
+    "没有外部脚本或样式表",
+    "离线主题切换",
+    "浏览器下载源 JSON 一致",
+    "断网测试没有 HTTP(S) 请求",
+    "无 JavaScript 页面异常"
+  ],
+  "errors": [],
+  "fidelity_warnings": [
+    "图形未完成来源/视觉验收: rain",
+    "图形未完成来源/视觉验收: skill-graph",
+    "图形未完成来源/视觉验收: normal",
+    "图形未完成来源/视觉验收: degraded"
+  ],
+  "visual_review_status": [
+    {
+      "id": "rain",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "skill-graph",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "normal",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "degraded",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    }
+  ],
+  "browser_tested": true,
+  "demo_widget_tested": false
+}

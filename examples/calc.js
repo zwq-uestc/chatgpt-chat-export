@@ -1,0 +1,1 @@
+(()=>{const s=document.getElementById('demo-speed'),v=document.getElementById('demo-speed-value'),d=document.getElementById('demo-distance');function update(){let n=Number(s.value);v.textContent=n;d.textContent=(n*.5+n*n/10+5).toFixed(1)}s.addEventListener('input',update);document.getElementById('demo-reset').addEventListener('click',()=>{s.value=20;update()});update()})();

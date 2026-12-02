@@ -1,0 +1,31 @@
+{
+  "title": "离线对话导出示例",
+  "scope": "示例消息两条，非实际聊天历史",
+  "messages": [
+    {
+      "role": "user",
+      "content": "请用一个公式和交互例子解释停车距离。"
+    },
+    {
+      "role": "assistant",
+      "content": "# 停车距离\n\n公式：\\(v^2/(2a)\\)。\n\n\\[\nd=v\\tau+\\frac{v^2}{2a}+m\n\\]\n\n| 参数 | 数值 |\n|---|---|\n| 速度 | 20 m/s |\n\n[[widget:calc]]\n\n代码中的公式定界符应保持原样：`\\(not math\\)`。\n\n[[attachment:note]]"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "note",
+      "path": "note.txt",
+      "name": "示例附件.txt"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "calc",
+      "html": "calc.html",
+      "js": "calc.js",
+      "fidelity": "reconstructed",
+      "reference": "本包教学计算器源码",
+      "review": "pending"
+    }
+  ]
+}

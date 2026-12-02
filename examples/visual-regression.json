@@ -1,0 +1,52 @@
+{
+  "title": "图形保真回归示例",
+  "scope": "四张重建 SVG，非平台原始文件；以原对话和用户截图作为参考",
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "# 图形回归示例\n\n[[widget:rain]]\n\n[[widget:skill-graph]]\n\n[[widget:normal]]\n\n[[widget:degraded]]"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "rain",
+      "kind": "svg",
+      "source": "visuals/rain.svg",
+      "caption": "原始图形结构恢复示例：rain",
+      "alt": "rain",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "skill-graph",
+      "kind": "svg",
+      "source": "visuals/skill-graph.svg",
+      "caption": "原始图形结构恢复示例：skill-graph",
+      "alt": "skill-graph",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "normal",
+      "kind": "svg",
+      "source": "visuals/normal.svg",
+      "caption": "原始图形结构恢复示例：normal",
+      "alt": "normal",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "degraded",
+      "kind": "svg",
+      "source": "visuals/degraded.svg",
+      "caption": "原始图形结构恢复示例：degraded",
+      "alt": "degraded",
+      "fidelity": "reconstructed",
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    }
+  ]
+}

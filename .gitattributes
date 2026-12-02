@@ -1,0 +1,7 @@
+# The checked-in HTML and verification reports record the sample source bytes.
+/examples/*.json -text
+/examples/*.report.json text eol=lf
+/examples/*.verify.json text eol=lf
+/examples/*.html -text
+/examples/*.txt -text
+/examples/visuals/*.svg -text

@@ -1,0 +1,126 @@
+{
+  "source_sha256": "80371778aa494a0f70a86d02c1f29562f01ad4bad8f2c0ae60165c08c65f7b9c",
+  "messages": 1,
+  "attachments": [],
+  "warnings": [
+    "图形未完成来源/视觉验收: rain",
+    "图形未完成来源/视觉验收: skill-graph",
+    "图形未完成来源/视觉验收: normal",
+    "图形未完成来源/视觉验收: degraded"
+  ],
+  "math_total": 0,
+  "math_svg": 0,
+  "widgets_used": [
+    "rain",
+    "skill-graph",
+    "normal",
+    "degraded"
+  ],
+  "visuals": [
+    {
+      "id": "rain",
+      "kind": "svg",
+      "fidelity": "reconstructed",
+      "source": "visuals/rain.svg",
+      "sha256": "cf0004beeaba8e5a8db67e8e605206ee6e860d125265369be559575c42d271ca",
+      "source_bytes": 2477,
+      "structure": {
+        "elements": {
+          "svg": 1,
+          "rect": 6,
+          "text": 8,
+          "g": 1,
+          "path": 11
+        },
+        "ids": [],
+        "refs": [],
+        "viewBox": "0 0 340 267"
+      },
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "skill-graph",
+      "kind": "svg",
+      "fidelity": "reconstructed",
+      "source": "visuals/skill-graph.svg",
+      "sha256": "cf4a36d4d877cbf24ab21b61c788a2ef5e711b9418457e92e2737a9b1a890025",
+      "source_bytes": 1816,
+      "structure": {
+        "elements": {
+          "svg": 1,
+          "rect": 7,
+          "text": 7,
+          "g": 1,
+          "path": 3
+        },
+        "ids": [],
+        "refs": [],
+        "viewBox": "0 0 320 208"
+      },
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "normal",
+      "kind": "svg",
+      "fidelity": "reconstructed",
+      "source": "visuals/normal.svg",
+      "sha256": "753b890cf23d048a9a38a01d513ebe022fd2f736d59a049dc8c9fc3210e51e01",
+      "source_bytes": 1547,
+      "structure": {
+        "elements": {
+          "svg": 1,
+          "text": 8,
+          "ellipse": 4,
+          "defs": 1,
+          "clipPath": 1,
+          "circle": 1,
+          "path": 1
+        },
+        "ids": [
+          "normalcap"
+        ],
+        "refs": [
+          "normalcap"
+        ],
+        "viewBox": "0 0 340 226"
+      },
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    },
+    {
+      "id": "degraded",
+      "kind": "svg",
+      "fidelity": "reconstructed",
+      "source": "visuals/degraded.svg",
+      "sha256": "019eef5cb7c623f277fea5f6723d4ffd6d246d52b617d4f75de4a33f368d49c8",
+      "source_bytes": 1948,
+      "structure": {
+        "elements": {
+          "svg": 1,
+          "text": 6,
+          "ellipse": 6,
+          "defs": 1,
+          "clipPath": 1,
+          "circle": 2,
+          "path": 4
+        },
+        "ids": [
+          "degradedcap"
+        ],
+        "refs": [
+          "degradedcap"
+        ],
+        "viewBox": "0 0 340 226"
+      },
+      "reference": "原对话可见图形及用户截图（正常工况以原对话为参考）",
+      "review": "pending"
+    }
+  ],
+  "scope": "四张重建 SVG，非平台原始文件；以原对话和用户截图作为参考",
+  "tables": 0,
+  "figures": 4,
+  "nav_anchors": 2,
+  "output_bytes": 32405
+}

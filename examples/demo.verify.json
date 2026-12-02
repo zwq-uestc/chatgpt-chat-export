@@ -1,0 +1,39 @@
+{
+  "checks_passed": [
+    "源 JSON SHA-256",
+    "与输入源 JSON 字节相同",
+    "消息数量一致",
+    "公式数量一致",
+    "公式 SVG 数量一致",
+    "表格数量一致",
+    "附件哈希: 示例附件.txt",
+    "附件源文件字节: 示例附件.txt",
+    "DOM ID 唯一",
+    "所有目录锚点存在",
+    "没有外部脚本或样式表",
+    "离线主题切换",
+    "离线全文搜索",
+    "搜索下一项",
+    "滑块计算正确",
+    "计算器重置正确",
+    "代码内公式标记保持字面",
+    "浏览器下载源 JSON 一致",
+    "浏览器下载附件一致",
+    "断网测试没有 HTTP(S) 请求",
+    "无 JavaScript 页面异常"
+  ],
+  "errors": [],
+  "fidelity_warnings": [
+    "组件未完成保真验收: calc"
+  ],
+  "visual_review_status": [
+    {
+      "id": "calc",
+      "fidelity": "reconstructed",
+      "reference": "本包教学计算器源码",
+      "review": "pending"
+    }
+  ],
+  "browser_tested": true,
+  "demo_widget_tested": true
+}

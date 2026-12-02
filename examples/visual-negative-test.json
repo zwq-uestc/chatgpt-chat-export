@@ -1,0 +1,9 @@
+{
+  "test": "删除退化图箭头尖 path 后，验证器应拒绝",
+  "exit_code": 1,
+  "errors": [
+    "图形字节哈希: degraded",
+    "SVG 几何与内部引用结构: degraded",
+    "图形原文件字节: degraded"
+  ]
+}

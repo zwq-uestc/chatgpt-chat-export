@@ -1,0 +1,35 @@
+{
+  "source_sha256": "3fa296f8fee28b5f5b2d61ddc2edd63e9f6a70e84d0c76a5a278a3c6fd2c2c0e",
+  "messages": 2,
+  "attachments": [
+    {
+      "id": "note",
+      "name": "示例附件.txt",
+      "bytes": 46,
+      "sha256": "560ca629c665d68e684d3df378f5966e693331143b1346d0cdb7d2578b71735b"
+    }
+  ],
+  "warnings": [
+    "组件未完成保真验收: calc"
+  ],
+  "math_total": 2,
+  "math_svg": 2,
+  "widgets_used": [
+    "calc"
+  ],
+  "visuals": [
+    {
+      "id": "calc",
+      "kind": "html",
+      "fidelity": "reconstructed",
+      "reference": "本包教学计算器源码",
+      "review": "pending",
+      "expected": {}
+    }
+  ],
+  "scope": "示例消息两条，非实际聊天历史",
+  "tables": 1,
+  "figures": 1,
+  "nav_anchors": 3,
+  "output_bytes": 28820
+}
