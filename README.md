@@ -1,6 +1,6 @@
-<h1 align="center">Offline Chat Export</h1>
+<h1 align="center">Chatgpt Offline Chat Export</h1>
 
-<p align="center"><strong>把对话、公式和附件归档成一个可交互的离线 HTML</strong></p>
+<p align="center"><strong>把Chatgpt网页端的对话、公式和附件归档成一个可交互的离线 HTML</strong></p>
 <p align="center">在浏览器里搜索、查公式、操作计算器，随时下载原文和附件。</p>
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
