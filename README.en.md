@@ -14,14 +14,22 @@
 
 ## Preview
 
-<p align="center">
-  <img src="docs/demo-preview.png" alt="Offline archive screenshot showing the table of contents, messages, rendered equations, a table, and a stopping-distance calculator" width="960">
-</p>
+These screenshots show the same part of a conversation. The exported HTML keeps the response and its Drawer mockup, with a table of contents on the left and search at the top. Select either image to view it at full size.
+
+### Original ChatGPT conversation
+
+[![Drawer mockup in the original ChatGPT response](docs/chatgpt-original.png)](docs/chatgpt-original.png)
+
+### Exported offline HTML
+
+[![Exported offline page with the navigation sidebar, toolbar, and Drawer mockup](docs/exported-html.png)](docs/exported-html.png)
+
+### Downloadable examples
 
 | Download | What to try |
 | --- | --- |
 | [Interactive HTML demo](examples/demo.html) | Browse two messages, two equations, and a table. Move the calculator slider and download the embedded text attachment. |
-| [Graphics regression demo](examples/visual-regression.html) | Inspect four reconstructed SVGs with relationships, dashed outlines, intersections, and an arrow showing movement. [See the screenshot](docs/visual-preview.png). |
+| [Graphics regression demo](examples/visual-regression.html) | Inspect four reconstructed SVGs with relationships, dashed outlines, intersections, and an arrow showing movement. |
 
 On each GitHub file page, select **Download raw file**, save the HTML, and open it in a browser. The demos use the bundled sample data and show the exporter's Chinese interface.
 

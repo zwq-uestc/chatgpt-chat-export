@@ -14,14 +14,22 @@
 
 ## 效果预览
 
-<p align="center">
-  <img src="docs/demo-preview.png" alt="离线 HTML 归档实拍，显示左侧目录、对话、数学公式、表格和停车距离计算器" width="960">
-</p>
+以下两张截图展示同一段对话。导出的 HTML 保留了这段回复和「Drawer」界面，并提供左侧目录和顶部搜索。点击图片可查看原尺寸。
+
+### 原始 ChatGPT 对话
+
+[![原始 ChatGPT 回复中的 Drawer 界面示意](docs/chatgpt-original.png)](docs/chatgpt-original.png)
+
+### 导出的离线 HTML
+
+[![导出后的离线页面，包含左侧对话目录、顶部工具栏和 Drawer 界面](docs/exported-html.png)](docs/exported-html.png)
+
+### 可下载示例
 
 | 下载 | 打开后可以体验 |
 | --- | --- |
 | [交互示例 HTML](examples/demo.html) | 两条示例消息、两处数学公式、一张表、一个滑块计算器和一个可下载的文本附件。移动滑块，观察停车距离随速度变化。 |
-| [图形回归示例 HTML](examples/visual-regression.html) | 四张重建的 SVG 图，展示关系图、虚线、交集和迁移箭头。[查看图形截图](docs/visual-preview.png)。 |
+| [图形回归示例 HTML](examples/visual-regression.html) | 四张重建的 SVG 图，展示关系图、虚线、交集和迁移箭头。 |
 
 在 GitHub 文件页点 **Download raw file**，将 HTML 保存到本地，然后用浏览器打开。示例使用项目内附的演示数据。
 
